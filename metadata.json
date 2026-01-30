@@ -1,0 +1,7 @@
+{
+  "name": "Heal Jai",
+  "description": "A soothing emotional support application featuring three unique AI companions and daily healing quotes.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
